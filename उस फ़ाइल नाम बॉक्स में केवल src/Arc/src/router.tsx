@@ -1,0 +1,1 @@
+ import { createRouter, createRootRoute } from '@tanstack/react-router'  const rootRoute = createRootRoute();  const router = createRouter({ rootRoute });  export { router };  declare module '@tanstack/react-router' {  interface Register { router: typeof router } }  export default router;
